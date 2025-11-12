@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursor 介紹報告</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- 進度條 -->
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <!-- 幻燈片容器 -->
+        <div class="slides-wrapper" id="slidesWrapper">
+            
+            <!-- 幻燈片 1: 封面 -->
+            <section class="slide active" data-slide="1">
+                <div class="slide-content">
+                    <div class="cover-content">
+                        <h1 class="main-title">Cursor</h1>
+                        <h2 class="subtitle">AI 驅動的程式碼編輯器</h2>
+                        <div class="cover-decoration">
+                            <div class="code-snippet">
+                                <span class="code-line"><span class="keyword">import</span> <span class="string">cursor</span></span>
+                                <span class="code-line"><span class="keyword">from</span> <span class="string">future</span> <span class="keyword">import</span> <span class="string">coding</span></span>
+                            </div>
+                        </div>
+                        <p class="author">探索未來的程式設計體驗</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 幻燈片 2: 什麼是 Cursor -->
+            <section class="slide" data-slide="2">
+                <div class="slide-content">
+                    <h1 class="slide-title">什麼是 Cursor？</h1>
+                    <div class="content-grid">
+                        <div class="feature-card">
+                            <div class="icon">🤖</div>
+                            <h3>AI 程式碼助手</h3>
+                            <p>整合 GPT-4、Claude 等頂尖 AI 模型，提供智能程式碼生成、重構和優化建議，讓程式設計更智能、更高效</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon">⚡</div>
+                            <h3>即時程式碼生成</h3>
+                            <p>透過自然語言描述，自動生成高品質、符合最佳實踐的程式碼，支援多種程式語言和框架</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon">🔍</div>
+                            <h3>智能程式碼理解</h3>
+                            <p>深度理解您的程式碼庫結構和上下文，提供精準的建議、重構方案和錯誤修復</p>
+                        </div>
+                    </div>
+                    <div style="margin-top: 30px; text-align: center; color: var(--text-secondary);">
+                        <p>Cursor 是基於 VS Code 的 AI 驅動編輯器，專為現代開發者設計</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 幻燈片 3: 核心功能 -->
+            <section class="slide" data-slide="3">
+                <div class="slide-content">
+                    <h1 class="slide-title">核心功能</h1>
+                    <div class="features-list">
+                        <div class="feature-item" data-animate="fadeInUp">
+                            <div class="feature-number">01</div>
+                            <div class="feature-text">
+                                <h3>Chat 對話式程式設計</h3>
+                                <p>與 AI 進行自然對話，描述您的需求或問題，Cursor 會理解上下文並提供解決方案。支援多輪對話，可以持續優化和改進程式碼</p>
+                            </div>
+                        </div>
+                        <div class="feature-item" data-animate="fadeInUp">
+                            <div class="feature-number">02</div>
+                            <div class="feature-text">
+                                <h3>Composer 組合式開發</h3>
+                                <p>一次編輯多個檔案，AI 協助您完成複雜的程式碼重構、功能遷移和架構調整。理解整個專案結構，確保變更的一致性</p>
+                            </div>
+                        </div>
+                        <div class="feature-item" data-animate="fadeInUp">
+                            <div class="feature-number">03</div>
+                            <div class="feature-text">
+                                <h3>程式碼自動補全</h3>
+                                <p>基於上下文的智能補全，理解您的程式碼意圖，提供精準的建議。支援函數、類別、變數名稱和完整程式碼片段的自動完成</p>
+                            </div>
+                        </div>
+                        <div class="feature-item" data-animate="fadeInUp">
+                            <div class="feature-number">04</div>
+                            <div class="feature-text">
+                                <h3>程式碼審查與優化</h3>
+                                <p>自動檢測潛在問題、安全漏洞和效能瓶頸，提供改進建議。確保程式碼品質、可維護性和最佳實踐</p>
+                            </div>
+                        </div>
+                        <div class="feature-item" data-animate="fadeInUp">
+                            <div class="feature-number">05</div>
+                            <div class="feature-text">
+                                <h3>智能程式碼搜尋</h3>
+                                <p>使用自然語言搜尋程式碼庫，快速找到相關函數、類別或功能。理解程式碼語義，不只是關鍵字匹配</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 幻燈片 4: 技術優勢 -->
+            <section class="slide" data-slide="4">
+                <div class="slide-content">
+                    <h1 class="slide-title">技術優勢</h1>
+                    <div class="tech-stack">
+                        <div class="tech-item">
+                            <div class="tech-icon">🧠</div>
+                            <h3>先進 AI 模型</h3>
+                            <p>整合 GPT-4、Claude 3.5 Sonnet、Claude 3 Opus 等頂尖 AI 模型，可自由切換不同模型以獲得最佳效果</p>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🔐</div>
+                            <h3>隱私保護</h3>
+                            <p>提供本地處理選項，支援自託管模型。可選擇不將程式碼發送到外部伺服器，保護您的程式碼安全</p>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🌐</div>
+                            <h3>多語言支援</h3>
+                            <p>支援 Python、JavaScript、TypeScript、Go、Rust、Java、C++ 等所有主流程式語言和框架</p>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">⚙️</div>
+                            <h3>高度可定制</h3>
+                            <p>豐富的設定選項、快捷鍵自定義、主題切換，完全適配您的開發習慣和工作流程</p>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🚀</div>
+                            <h3>高效能</h3>
+                            <p>基於 VS Code 架構，保持輕量級和快速響應。智能快取機制，減少重複計算</p>
+                        </div>
+                        <div class="tech-item">
+                            <div class="tech-icon">🔗</div>
+                            <h3>無縫整合</h3>
+                            <p>與 Git、GitHub、Docker 等開發工具完美整合，支援擴充套件生態系統</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 幻燈片 5: 使用場景 -->
+            <section class="slide" data-slide="5">
+                <div class="slide-content">
+                    <h1 class="slide-title">適用場景</h1>
+                    <div class="scenarios">
+                        <div class="scenario-card">
+                            <h3>🚀 快速原型開發</h3>
+                            <p>快速將想法轉化為可執行的程式碼</p>
+                        </div>
+                        <div class="scenario-card">
+                            <h3>📚 學習新技術</h3>
+                            <p>透過 AI 解釋和範例，快速掌握新框架</p>
+                        </div>
+                        <div class="scenario-card">
+                            <h3>🐛 除錯與優化</h3>
+                            <p>智能診斷問題，提供解決方案</p>
+                        </div>
+                        <div class="scenario-card">
+                            <h3>📝 程式碼重構</h3>
+                            <p>自動化重構，提升程式碼品質和可維護性</p>
+                        </div>
+                        <div class="scenario-card">
+                            <h3>📖 文件生成</h3>
+                            <p>自動生成程式碼註解和技術文件</p>
+                        </div>
+                        <div class="scenario-card">
+                            <h3>🧪 測試撰寫</h3>
+                            <p>自動生成單元測試和整合測試</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 幻燈片 6: 工作流程 -->
+            <section class="slide" data-slide="6">
+                <div class="slide-content">
+                    <h1 class="slide-title">工作流程</h1>
+                    <div class="workflow">
+                        <div class="workflow-step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h3>描述需求</h3>
+                                <p>用自然語言告訴 Cursor 您想做什麼</p>
+                            </div>
+                        </div>
+                        <div class="workflow-arrow">→</div>
+                        <div class="workflow-step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h3>AI 分析</h3>
+                                <p>Cursor 理解上下文並生成解決方案</p>
+                            </div>
+                        </div>
+                        <div class="workflow-arrow">→</div>
+                        <div class="workflow-step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h3>程式碼生成</h3>
+                                <p>自動生成高品質的程式碼</p>
+                            </div>
+                        </div>
+                        <div class="workflow-arrow">→</div>
+                        <div class="workflow-step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h3>審查與優化</h3>
+                                <p>檢查並改進生成的程式碼</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 幻燈片 7: 實際範例 1 -->
+            <section class="slide" data-slide="7">
+                <div class="slide-content">
+                    <h1 class="slide-title">實際範例 - React 元件</h1>
+                    <div class="example-container">
+                        <div class="example-prompt">
+                            <h3>💬 您的需求：</h3>
+                            <p>"建立一個 React 計數器元件，包含增加和減少按鈕，並添加重置功能"</p>
+                        </div>
+                        <div class="example-code">
+                            <h3>✨ Cursor 生成的程式碼：</h3>
+                            <pre><code><span class="keyword">import</span> React, { useState } <span class="keyword">from</span> <span class="string">'react'</span>;
+
+<span class="keyword">function</span> <span class="function">Counter</span>() {
+  <span class="keyword">const</span> [count, setCount] = <span class="function">useState</span>(<span class="number">0</span>);
+
+  <span class="keyword">const</span> <span class="function">increment</span> = () => <span class="function">setCount</span>(count + <span class="number">1</span>);
+  <span class="keyword">const</span> <span class="function">decrement</span> = () => <span class="function">setCount</span>(count - <span class="number">1</span>);
+  <span class="keyword">const</span> <span class="function">reset</span> = () => <span class="function">setCount</span>(<span class="number">0</span>);
+
+  <span class="keyword">return</span> (
+    &lt;<span class="tag">div</span> <span class="attr">className</span>=<span class="string">"counter"</span>&gt;
+      &lt;<span class="tag">h2</span>&gt;計數: {count}&lt;/<span class="tag">h2</span>&gt;
+      &lt;<span class="tag">button</span> <span class="attr">onClick</span>={increment}&gt;增加&lt;/<span class="tag">button</span>&gt;
+      &lt;<span class="tag">button</span> <span class="attr">onClick</span>={decrement}&gt;減少&lt;/<span class="tag">button</span>&gt;
+      &lt;<span class="tag">button</span> <span class="attr">onClick</span>={reset}&gt;重置&lt;/<span class="tag">button</span>&gt;
+    &lt;/<span class="tag">div</span>&gt;
+  );
+}
+
+<span class="keyword">export default</span> Counter;</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 幻燈片 10: 實際範例 2 -->
+            <section class="slide" data-slide="10">
+                <div class="slide-content">
+                    <h1 class="slide-title">實際範例 - API 處理</h1>
+                    <div class="example-container">
+                        <div class="example-prompt">
+                            <h3>💬 您的需求：</h3>
+                            <p>"建立一個 Python 函數，使用 async/await 從 API 獲取數據並處理錯誤"</p>
+                        </div>
+                        <div class="example-code">
+                            <h3>✨ Cursor 生成的程式碼：</h3>
+                            <pre><code><span class="keyword">import</span> aiohttp
+<span class="keyword">import</span> asyncio
+<span class="keyword">from</span> typing <span class="keyword">import</span> Optional, Dict
+
+<span class="keyword">async def</span> <span class="function">fetch_api_data</span>(url: str) -&gt; Optional[Dict]:
+    <span class="string">"""從 API 獲取數據並處理錯誤"""</span>
+    <span class="keyword">try</span>:
+        <span class="keyword">async with</span> aiohttp.ClientSession() <span class="keyword">as</span> session:
+            <span class="keyword">async with</span> session.get(url) <span class="keyword">as</span> response:
+                <span class="keyword">if</span> response.status == <span class="number">200</span>:
+                    <span class="keyword">return await</span> response.json()
+                <span class="keyword">else</span>:
+                    <span class="function">print</span>(<span class="string">f"錯誤: HTTP {response.status}"</span>)
+                    <span class="keyword">return None</span>
+    <span class="keyword">except</span> aiohttp.ClientError <span class="keyword">as</span> e:
+        <span class="function">print</span>(<span class="string">f"請求錯誤: {e}"</span>)
+        <span class="keyword">return None</span>
+    <span class="keyword">except</span> Exception <span class="keyword">as</span> e:
+        <span class="function">print</span>(<span class="string">f"未知錯誤: {e}"</span>)
+        <span class="keyword">return None</span>
+
+<span class="comment"># 使用範例</span>
+<span class="keyword">async def</span> <span class="function">main</span>():
+    data = <span class="keyword">await</span> <span class="function">fetch_api_data</span>(<span class="string">"https://api.example.com/data"</span>)
+    <span class="keyword">if</span> data:
+        <span class="function">print</span>(data)
+
+<span class="keyword">if</span> __name__ == <span class="string">"__main__"</span>:
+    asyncio.run(main())</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 幻燈片 8: 與其他工具比較 -->
+            <section class="slide" data-slide="8">
+                <div class="slide-content">
+                    <h1 class="slide-title">為什麼選擇 Cursor？</h1>
+                    <div class="content-grid">
+                        <div class="feature-card">
+                            <div class="icon">🎯</div>
+                            <h3>vs. GitHub Copilot</h3>
+                            <p>更強大的上下文理解能力，支援多檔案編輯和複雜重構任務。Chat 功能更智能，可以進行深度對話</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon">⚡</div>
+                            <h3>vs. ChatGPT</h3>
+                            <p>深度整合到編輯器中，無需切換視窗。理解整個專案結構，提供更精準的建議</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="icon">🔧</div>
+                            <h3>vs. 傳統 IDE</h3>
+                            <p>AI 驅動的智能輔助，不僅是語法高亮和自動補全，更是您的程式設計夥伴</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 幻燈片 9: 統計數據 -->
+            <section class="slide" data-slide="9">
+                <div class="slide-content">
+                    <h1 class="slide-title">驚人的數據</h1>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-number" data-target="10">0</div>
+                            <div class="stat-label">倍效率提升</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-target="50">0</div>
+                            <div class="stat-label">% 時間節省</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-target="100">0</div>
+                            <div class="stat-label">+ 語言支援</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-target="1">0</div>
+                            <div class="stat-label">M+ 開發者使用</div>
+                        </div>
+                    </div>
+                    <div style="margin-top: 30px; text-align: center; color: var(--text-secondary);">
+                        <p>根據用戶調查，使用 Cursor 的開發者平均編碼速度提升 3-5 倍</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 幻燈片 11: 進階功能 -->
+            <section class="slide" data-slide="11">
+                <div class="slide-content">
+                    <h1 class="slide-title">進階功能</h1>
+                    <div class="scenarios">
+                        <div class="scenario-card">
+                            <h3>📋 程式碼解釋</h3>
+                            <p>選取任何程式碼片段，AI 會詳細解釋其功能和運作原理，幫助理解複雜邏輯</p>
+                        </div>
+                        <div class="scenario-card">
+                            <h3>🔍 智能搜尋</h3>
+                            <p>使用自然語言搜尋程式碼庫，例如「找到所有處理用戶認證的函數」</p>
+                        </div>
+                        <div class="scenario-card">
+                            <h3>📝 自動生成註解</h3>
+                            <p>為函數和類別自動生成詳細的 JSDoc、Python docstring 等格式的註解</p>
+                        </div>
+                        <div class="scenario-card">
+                            <h3>🔄 程式碼轉換</h3>
+                            <p>在不同程式語言之間轉換程式碼，例如將 Python 轉換為 JavaScript</p>
+                        </div>
+                        <div class="scenario-card">
+                            <h3>🧪 測試生成</h3>
+                            <p>自動為您的程式碼生成單元測試、整合測試，確保程式碼品質</p>
+                        </div>
+                        <div class="scenario-card">
+                            <h3>📚 文件生成</h3>
+                            <p>自動生成 API 文件、README、技術文件，節省大量文檔撰寫時間</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 幻燈片 12: 最佳實踐 -->
+            <section class="slide" data-slide="12">
+                <div class="slide-content">
+                    <h1 class="slide-title">使用最佳實踐</h1>
+                    <div class="features-list">
+                        <div class="feature-item">
+                            <div class="feature-number">💡</div>
+                            <div class="feature-text">
+                                <h3>明確描述需求</h3>
+                                <p>使用清晰、具體的語言描述您的需求。例如：「建立一個處理用戶註冊的 API 端點，包含驗證和錯誤處理」</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-number">🎯</div>
+                            <div class="feature-text">
+                                <h3>提供上下文</h3>
+                                <p>在 Chat 中提及相關的檔案或函數，幫助 AI 更好地理解您的專案結構和需求</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-number">✅</div>
+                            <div class="feature-text">
+                                <h3>審查生成的程式碼</h3>
+                                <p>雖然 AI 生成的程式碼品質很高，但始終要審查和測試，確保符合您的專案標準</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-number">🔄</div>
+                            <div class="feature-text">
+                                <h3>迭代改進</h3>
+                                <p>使用多輪對話持續優化程式碼，要求 AI 添加功能、修復問題或改進效能</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 幻燈片 13: 結語 -->
+            <section class="slide" data-slide="13">
+                <div class="slide-content">
+                    <div class="closing-content">
+                        <h1 class="closing-title">開始您的 AI 程式設計之旅</h1>
+                        <p class="closing-text">Cursor 不僅僅是一個編輯器，更是您的程式設計夥伴。讓 AI 協助您專注於創新和解決問題，而不是重複性的編碼工作</p>
+                        <div class="closing-features">
+                            <div class="closing-feature">✨ 提升生產力</div>
+                            <div class="closing-feature">🎯 專注創新</div>
+                            <div class="closing-feature">🚀 加速開發</div>
+                            <div class="closing-feature">💡 智能輔助</div>
+                        </div>
+                        <div class="cta-button">
+                            <a href="https://cursor.sh" target="_blank">立即體驗 Cursor</a>
+                        </div>
+                        <p style="margin-top: 30px; color: var(--text-secondary); font-size: clamp(14px, 1.5vw, 18px);">
+                            免費試用，無需信用卡 | 支援 Windows、macOS、Linux
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- 導航按鈕 -->
+        <button class="nav-button prev" id="prevBtn" aria-label="上一張">
+            <span>‹</span>
+        </button>
+        <button class="nav-button next" id="nextBtn" aria-label="下一張">
+            <span>›</span>
+        </button>
+
+        <!-- 頁碼指示器 -->
+        <div class="slide-indicator">
+            <span id="currentSlide">1</span> / <span id="totalSlides">13</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
